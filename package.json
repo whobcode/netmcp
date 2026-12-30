@@ -19,7 +19,7 @@
 		"just-pick": "^4.2.0",
 		"octokit": "^5.0.4",
 		"workers-mcp": "^0.0.13",
-		"wrangler": "^4.95.0",
+		"wrangler": "^4.177.0",
 		"zod": "^3.25.76"
 	},
 	"devDependencies": {
